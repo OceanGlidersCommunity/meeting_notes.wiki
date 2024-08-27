@@ -3,7 +3,8 @@ Attendees
 Emma Gardner, Robyn Owen, Dan Hayes, Victor Turpin, Callum Rollo, Justin Buck, Pierre Testor, Katharine Weathers, Andrew Evans, Chantelle Layton
 
 
-# Discussed IUGC data management feedback https://github.com/OceanGlidersCommunity/meeting_notes/blob/main/2024/IUGC_DM_Workshop_June24.md
+# Discussed IUGC data management feedback 
+https://github.com/OceanGlidersCommunity/meeting_notes/blob/main/2024/IUGC_DM_Workshop_June24.md
 
 ## Discussed targeting new common sensors on gliders, providing guidance to users. Probably next on list will be sound, ADCP, microstructure.
 Agreed would help if there is a task team such as the Passive Acoustic Monitoring Glider Task Team. Emma to reach out to, and we can invite to DMTT meetings for data management input. 
